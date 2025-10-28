@@ -1,0 +1,11 @@
+C:\Users\andre\RiderProjects\TicketsApp-AndreBoza\TicketsApp.AndreBoza.Domain\bin\Debug\net9.0\TicketsApp.AndreBoza.Domain.deps.json
+C:\Users\andre\RiderProjects\TicketsApp-AndreBoza\TicketsApp.AndreBoza.Domain\bin\Debug\net9.0\TicketsApp.AndreBoza.Domain.dll
+C:\Users\andre\RiderProjects\TicketsApp-AndreBoza\TicketsApp.AndreBoza.Domain\bin\Debug\net9.0\TicketsApp.AndreBoza.Domain.pdb
+C:\Users\andre\RiderProjects\TicketsApp-AndreBoza\TicketsApp.AndreBoza.Domain\obj\Debug\net9.0\TicketsApp.AndreBoza.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\RiderProjects\TicketsApp-AndreBoza\TicketsApp.AndreBoza.Domain\obj\Debug\net9.0\TicketsApp.AndreBoza.Domain.AssemblyInfoInputs.cache
+C:\Users\andre\RiderProjects\TicketsApp-AndreBoza\TicketsApp.AndreBoza.Domain\obj\Debug\net9.0\TicketsApp.AndreBoza.Domain.AssemblyInfo.cs
+C:\Users\andre\RiderProjects\TicketsApp-AndreBoza\TicketsApp.AndreBoza.Domain\obj\Debug\net9.0\TicketsApp.AndreBoza.Domain.csproj.CoreCompileInputs.cache
+C:\Users\andre\RiderProjects\TicketsApp-AndreBoza\TicketsApp.AndreBoza.Domain\obj\Debug\net9.0\TicketsApp.AndreBoza.Domain.dll
+C:\Users\andre\RiderProjects\TicketsApp-AndreBoza\TicketsApp.AndreBoza.Domain\obj\Debug\net9.0\refint\TicketsApp.AndreBoza.Domain.dll
+C:\Users\andre\RiderProjects\TicketsApp-AndreBoza\TicketsApp.AndreBoza.Domain\obj\Debug\net9.0\TicketsApp.AndreBoza.Domain.pdb
+C:\Users\andre\RiderProjects\TicketsApp-AndreBoza\TicketsApp.AndreBoza.Domain\obj\Debug\net9.0\ref\TicketsApp.AndreBoza.Domain.dll

@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "TicketsApp.AndreBoza.Application/1.0.0": {
+        "dependencies": {
+          "TicketsApp.AndreBoza.Domain": "1.0.0"
+        },
+        "runtime": {
+          "TicketsApp.AndreBoza.Application.dll": {}
+        }
+      },
+      "TicketsApp.AndreBoza.Domain/1.0.0": {
+        "runtime": {
+          "TicketsApp.AndreBoza.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TicketsApp.AndreBoza.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TicketsApp.AndreBoza.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
