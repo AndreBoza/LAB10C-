@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketsApp-AndreBoza", "TicketsApp-AndreBoza\TicketsApp-AndreBoza.csproj", "{D9995F8B-FF13-4F45-8A9E-FEF2B48D8FC7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketsApp.AndreBoza.Domain", "TicketsApp.AndreBoza.Domain\TicketsApp.AndreBoza.Domain.csproj", "{F045D9DB-FD1A-4B00-B0EA-6B61BA9441EE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketsApp.AndreBoza.Application", "TicketsApp.AndreBoza.Application\TicketsApp.AndreBoza.Application.csproj", "{0C584AA1-7D67-4916-8DA3-71728BD3B181}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketsApp.AndreBoza.Infrastructure", "TicketsApp.AndreBoza.Infrastructure\TicketsApp.AndreBoza.Infrastructure.csproj", "{D7E50FE0-724F-412B-8972-079EF2DAC815}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D9995F8B-FF13-4F45-8A9E-FEF2B48D8FC7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9995F8B-FF13-4F45-8A9E-FEF2B48D8FC7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9995F8B-FF13-4F45-8A9E-FEF2B48D8FC7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9995F8B-FF13-4F45-8A9E-FEF2B48D8FC7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F045D9DB-FD1A-4B00-B0EA-6B61BA9441EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F045D9DB-FD1A-4B00-B0EA-6B61BA9441EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F045D9DB-FD1A-4B00-B0EA-6B61BA9441EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F045D9DB-FD1A-4B00-B0EA-6B61BA9441EE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0C584AA1-7D67-4916-8DA3-71728BD3B181}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C584AA1-7D67-4916-8DA3-71728BD3B181}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C584AA1-7D67-4916-8DA3-71728BD3B181}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C584AA1-7D67-4916-8DA3-71728BD3B181}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D7E50FE0-724F-412B-8972-079EF2DAC815}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7E50FE0-724F-412B-8972-079EF2DAC815}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7E50FE0-724F-412B-8972-079EF2DAC815}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7E50FE0-724F-412B-8972-079EF2DAC815}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

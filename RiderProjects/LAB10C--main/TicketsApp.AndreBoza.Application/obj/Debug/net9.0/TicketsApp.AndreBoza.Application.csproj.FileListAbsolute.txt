@@ -1,0 +1,15 @@
+C:\Users\andre\RiderProjects\LAB10C--main\TicketsApp.AndreBoza.Application\bin\Debug\net9.0\TicketsApp.AndreBoza.Application.deps.json
+C:\Users\andre\RiderProjects\LAB10C--main\TicketsApp.AndreBoza.Application\bin\Debug\net9.0\TicketsApp.AndreBoza.Application.dll
+C:\Users\andre\RiderProjects\LAB10C--main\TicketsApp.AndreBoza.Application\bin\Debug\net9.0\TicketsApp.AndreBoza.Application.pdb
+C:\Users\andre\RiderProjects\LAB10C--main\TicketsApp.AndreBoza.Application\bin\Debug\net9.0\TicketsApp.AndreBoza.Domain.dll
+C:\Users\andre\RiderProjects\LAB10C--main\TicketsApp.AndreBoza.Application\bin\Debug\net9.0\TicketsApp.AndreBoza.Domain.pdb
+C:\Users\andre\RiderProjects\LAB10C--main\TicketsApp.AndreBoza.Application\obj\Debug\net9.0\TicketsApp.AndreBoza.Application.csproj.AssemblyReference.cache
+C:\Users\andre\RiderProjects\LAB10C--main\TicketsApp.AndreBoza.Application\obj\Debug\net9.0\TicketsApp.AndreBoza.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\RiderProjects\LAB10C--main\TicketsApp.AndreBoza.Application\obj\Debug\net9.0\TicketsApp.AndreBoza.Application.AssemblyInfoInputs.cache
+C:\Users\andre\RiderProjects\LAB10C--main\TicketsApp.AndreBoza.Application\obj\Debug\net9.0\TicketsApp.AndreBoza.Application.AssemblyInfo.cs
+C:\Users\andre\RiderProjects\LAB10C--main\TicketsApp.AndreBoza.Application\obj\Debug\net9.0\TicketsApp.AndreBoza.Application.csproj.CoreCompileInputs.cache
+C:\Users\andre\RiderProjects\LAB10C--main\TicketsApp.AndreBoza.Application\obj\Debug\net9.0\TicketsA.5C830E89.Up2Date
+C:\Users\andre\RiderProjects\LAB10C--main\TicketsApp.AndreBoza.Application\obj\Debug\net9.0\TicketsApp.AndreBoza.Application.dll
+C:\Users\andre\RiderProjects\LAB10C--main\TicketsApp.AndreBoza.Application\obj\Debug\net9.0\refint\TicketsApp.AndreBoza.Application.dll
+C:\Users\andre\RiderProjects\LAB10C--main\TicketsApp.AndreBoza.Application\obj\Debug\net9.0\TicketsApp.AndreBoza.Application.pdb
+C:\Users\andre\RiderProjects\LAB10C--main\TicketsApp.AndreBoza.Application\obj\Debug\net9.0\ref\TicketsApp.AndreBoza.Application.dll
